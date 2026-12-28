@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>CV — Huỳnh Đại Phú — Flutter Developer</title>
+  <title>CV Huỳnh Đại Phú - Flutter Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&display=swap" rel="stylesheet">
@@ -166,10 +166,8 @@
     <section class="sec">
       <div class="sec__h"><small>01</small><h2>Tóm tắt</h2></div>
       <p class="summary">
-        Flutter Developer (mid-level), có <b>6 năm phát triển ứng dụng mobile đa nền tảng</b> (iOS &amp; Android) cho <b>fintech, doanh nghiệp và đô thị thông minh</b>.
-        Gần nhất tôi phát triển 2 app giao dịch FX cho thị trường Nhật Bản: <b>SBI FX</b> (đã có trên store) và <b>OANDA証券</b> (developer chính cùng leader, dựng từ con số 0 đến bản phát hành 1.0.0, 11/2026).
-        Tôi làm chính phần <b>đặt lệnh, cập nhật giá realtime và đăng nhập</b>. Trước đó tôi là <b>developer chính của CiAMS</b>, hệ thống quản lý tài sản cho nhân viên Vinpearl, và đã <b>giảm 30% thời gian tải app</b>.
-        Tôi có kinh nghiệm dẫn dắt nhóm nhỏ, review code, xây codebase theo Clean Architecture và viết test, và <b>dùng AI (Claude Code, GitHub Copilot) hằng ngày</b> để viết code, debug và kiểm thử.
+        Tôi là Flutter Developer mid-level, làm app mobile từ tháng 01/2020. Gần bốn năm nay tôi làm remote từ Nha Trang cho GUIDE, trên hai app giao dịch FX của Nhật: <b>SBI FX</b> và <b>OANDA証券</b>. Phần tôi làm chính là đặt lệnh, cập nhật giá realtime và đăng nhập. Với OANDA証券, tôi là developer chính cùng leader từ ngày đầu dự án đến bản 1.0.0 (11/2026).
+        Trước đó tôi là developer chính của <b>CiAMS</b>, app quản lý tài sản cho nhân viên Vinpearl, và từng làm team lead nhóm 3 người ở FPT Software. Tôi quen xây codebase theo Clean Architecture, có viết test và review code. Claude Code và GitHub Copilot là công cụ tôi dùng hằng ngày.
       </p>
     </section>
 
@@ -177,37 +175,37 @@
       <div class="sec__h"><small>02</small><h2>Kinh nghiệm làm việc</h2></div>
 
       <article class="job">
-        <p class="when">01/2023 — Hiện tại<span>Trụ sở: Tân Bình, TP. HCM<br>Hình thức làm việc: Remote tại Nha Trang</span></p>
+        <p class="when">01/2023 – Hiện tại<span>Trụ sở: Tân Bình, TP. HCM<br>Hình thức làm việc: Remote tại Nha Trang</span></p>
         <div>
           <h3 class="role">Lập trình viên Mobile (Flutter) · <em>GUIDE Co., Ltd</em></h3>
-          <p class="ctx">Phát triển 2 app giao dịch FX cho SBI FX và OANDA証券, phục vụ thị trường Nhật Bản. Mỗi dự án có team mobile 3 người (1 leader, 2 developer), làm việc với khách hàng Nhật qua BrSE.</p>
+          <p class="ctx">Làm 2 app giao dịch FX cho thị trường Nhật, SBI FX và OANDA証券. Team mobile mỗi dự án có 3 người (1 leader, 2 developer), trao đổi với khách hàng Nhật qua BrSE.</p>
           <ul class="wins">
-            <li>Làm chính phần <b>đặt lệnh của SBIFX</b>, lõi nghiệp vụ của app: đủ các loại lệnh (thường, IFD, OCO, IFD-OCO, Limit/Stop, Trail, Speed Order), sửa lệnh, đóng vị thế hàng loạt, cùng công thức <b>lãi/lỗ quy ra Yên và tính theo pips</b>. Qua kiểm thử tích hợp (ITb) <b>không phát sinh lỗi nghiêm trọng</b>.</li>
-            <li>Là <b>developer chính cùng leader</b>, dựng <b>app OANDA từ con số 0</b> (02/2025) đến <b>bản phát hành 1.0.0</b> (<b>11/2026</b>): home, watchlist, đặt lệnh, position. App đã lên Google Play và TestFlight, beta kín cho <b>100 người dùng</b> do OANDA mời, <b>giao dịch bằng tài khoản thật</b>.</li>
-            <li>Xây phần <b>cập nhật giá và vị thế realtime</b>: dữ liệu không bị mất hay sai thứ tự khi mạng chậm, khi đổi tab hoặc khi app chạy nền.</li>
-            <li>Đưa app OANDA lên <b>màn hình gập và màn hình kép</b> (Pixel Fold, Android Adaptive Apps, <b>iPhone Duo trên iOS 27 SDK</b>): bố cục responsive theo kích thước màn hình; giữ đúng trạng thái và <b>phiên đăng nhập</b> khi gập, mở hoặc xoay máy; sửa lỗi <b>app bị treo khi đổi chế độ điều hướng hệ thống</b> (xử lý cả phía native Android).</li>
-            <li>Đề xuất và dựng <b>mock stream API, mock Remote Config</b> và cơ chế <b>chuyển nhanh giữa API thật và stub API</b>, giúp cả team phát triển và test mà không phải chờ backend. Review code cho các thành viên trong team.</li>
-            <li>Đưa <b>AI (GitHub Copilot, sau đó là Claude Code)</b> vào công việc hằng ngày: viết code, debug, <b>dò root cause từ log</b>, review code và viết test, nhờ vậy <b>phủ được nhiều case kiểm thử hơn</b>, kể cả test thao tác trên giao diện app.</li>
+            <li>Làm chính phần đặt lệnh của <b>SBI FX</b>: lệnh thường, IFD, OCO, IFD-OCO, Limit/Stop, Trail, Speed Order, sửa lệnh và đóng vị thế hàng loạt. Tôi cũng viết phần tính lãi/lỗ theo pips và quy ra Yên. Kiểm thử tích hợp (ITb) không phát sinh lỗi nghiêm trọng.</li>
+            <li>Là developer chính cùng leader của app <b>OANDA証券</b> từ lúc bắt đầu (02/2025) đến bản 1.0.0 (11/2026), làm các màn hình home, watchlist, đặt lệnh và position. App đang beta kín trên Google Play và TestFlight cho 100 người do OANDA mời, giao dịch bằng tài khoản thật.</li>
+            <li>Viết phần cập nhật giá và vị thế realtime. Dữ liệu không bị mất hay sai thứ tự khi mạng chậm, khi đổi tab hoặc khi app chạy nền.</li>
+            <li>Đưa app OANDA証券 lên màn hình gập và màn hình kép (Pixel Fold, Android Adaptive Apps, iPhone Duo với iOS 27 SDK). Bố cục đổi theo kích thước màn hình; gập, mở hay xoay máy thì app vẫn giữ trạng thái và phiên đăng nhập. Tôi cũng sửa lỗi app bị treo khi đổi chế độ điều hướng hệ thống, phải xử lý cả ở phía native Android.</li>
+            <li>Đề xuất và dựng mock stream API, mock Remote Config và cách chuyển nhanh giữa API thật với stub API. Cả team code và test được khi backend chưa xong. Tôi có review code cho các thành viên khác.</li>
+            <li>Dùng GitHub Copilot, sau này là Claude Code, hằng ngày để viết code, debug, dò root cause từ log, review và viết test. Nhờ vậy test phủ được nhiều case hơn, kể cả test thao tác trên giao diện app.</li>
           </ul>
         </div>
       </article>
 
       <article class="job">
-        <p class="when">11/2021 — 12/2022<span>Quận 3, TP. HCM</span></p>
+        <p class="when">11/2021 – 12/2022<span>Quận 3, TP. HCM</span></p>
         <div>
           <h3 class="role">Lập trình viên Mobile (Flutter) · <em>VinHMS Software JSC</em></h3>
           <p class="ctx">Developer chính của <b>CiAMS</b>, app quản lý tài sản doanh nghiệp (EAM) dùng nội bộ cho nhân viên Vinpearl.</p>
           <ul class="wins">
-            <li>Là <b>developer chính</b>, đưa CiAMS về đích <b>đúng hạn</b> dù yêu cầu nghiệp vụ thay đổi liên tục.</li>
-            <li>Xây chế độ <b>offline</b>: app vẫn dùng được khi mất mạng và <b>tự đồng bộ dữ liệu khi có mạng lại</b>. Cache dữ liệu cục bộ (SQLite) kết hợp lazy loading giúp <b>giảm 30% thời gian tải app</b>.</li>
-            <li>Xây các nghiệp vụ trên app: <b>kiểm kê tài sản bằng quét mã</b>, giao việc và bảo trì, tra cứu thông tin và lịch sử vòng đời tài sản, quản lý kho vật tư – phụ tùng, <b>báo lỗi kèm chụp ảnh</b> và ghi chỉ số điện nước.</li>
-            <li>Phối hợp với DevOps và backend để <b>tích hợp Datadog</b> vào app, giúp theo dõi lỗi và hiệu năng ngay trên môi trường thật.</li>
+            <li>Giao app đúng hạn dù yêu cầu nghiệp vụ thay đổi liên tục.</li>
+            <li>Làm chế độ offline: mất mạng app vẫn dùng được, có mạng lại thì tự đồng bộ. Cache bằng SQLite cùng lazy loading <b>giảm 30%</b> thời gian tải app.</li>
+            <li>Làm các nghiệp vụ kiểm kê tài sản bằng quét mã, giao việc và bảo trì, tra cứu thông tin và lịch sử vòng đời tài sản, kho vật tư phụ tùng, báo lỗi kèm ảnh, ghi chỉ số điện nước.</li>
+            <li>Cùng DevOps và backend đưa Datadog vào app để theo dõi lỗi và hiệu năng trên production.</li>
           </ul>
         </div>
       </article>
     </section>
 
-    <footer class="page__foot"><span>Huỳnh Đại Phú — Flutter Developer</span><span>1 / 2</span></footer>
+    <footer class="page__foot"><span>Huỳnh Đại Phú · Flutter Developer</span><span>1 / 2</span></footer>
   </section>
 
   <!-- ═════════════ TRANG 2 ═════════════ -->
@@ -216,26 +214,26 @@
       <div class="sec__h"><small>02</small><h2>Kinh nghiệm làm việc <span style="font:400 9pt var(--sans);color:var(--ink-3)">(tiếp)</span></h2></div>
 
       <article class="job">
-        <p class="when">11/2020 — 10/2021<span>TP. Thủ Đức, TP. HCM</span></p>
+        <p class="when">11/2020 – 10/2021<span>TP. Thủ Đức, TP. HCM</span></p>
         <div>
           <h3 class="role">Lập trình viên Mobile (Flutter) · <em>FPT Software</em></h3>
-          <p class="ctx">Phát triển DxKit, app tiện ích dành cho cư dân khu đô thị.</p>
+          <p class="ctx">Làm <b>DxKit</b>, app tiện ích cho cư dân khu đô thị.</p>
           <ul class="wins">
-            <li><b>Team Lead dự án DxKit</b> (03–06/2021), dẫn dắt nhóm <b>3 người</b> ở giai đoạn kick-off. Tôi nhận yêu cầu từ BA, chia task, giao cho đúng người và giữ dự án đúng tiến độ.</li>
-            <li>Điều phối việc phát hành phiên bản mới, cập nhật tính năng và bản sửa lỗi.</li>
-            <li>Phân tích báo cáo lỗi để tìm ra xu hướng và xử lý dứt điểm các lỗi tái diễn.</li>
+            <li>Team Lead nhóm 3 người ở giai đoạn kick-off (03–06/2021). Tôi nhận yêu cầu từ BA, chia task cho từng người và giữ dự án đúng tiến độ.</li>
+            <li>Điều phối các đợt phát hành tính năng mới và bản sửa lỗi.</li>
+            <li>Đọc báo cáo lỗi để tìm những lỗi hay lặp lại và sửa dứt điểm.</li>
           </ul>
         </div>
       </article>
 
       <article class="job">
-        <p class="when">01/2020 — 10/2020<span>Quận 1, TP. HCM</span></p>
+        <p class="when">01/2020 – 10/2020<span>Quận 1, TP. HCM</span></p>
         <div>
           <h3 class="role">Lập trình viên Mobile (Flutter) · <em>Two Media Co., Ltd</em></h3>
-          <p class="ctx">Phát triển Mano, nền tảng kiểm duyệt và xem video.</p>
+          <p class="ctx">Làm <b>Mano</b>, nền tảng kiểm duyệt và xem video.</p>
           <ul class="wins">
-            <li>Cùng nhóm hoàn thiện app Mano trên Flutter: quản lý tài khoản và xem video đã kiểm duyệt.</li>
-            <li>Hỗ trợ đội backend (Golang / Buffalo) xây <b>API tải video lên AWS S3</b>, cùng <b>WebSocket server và client</b>.</li>
+            <li>Cùng nhóm hoàn thiện app Flutter, gồm quản lý tài khoản và xem video đã kiểm duyệt.</li>
+            <li>Hỗ trợ đội backend (Golang / Buffalo) làm API tải video lên AWS S3, WebSocket server và client.</li>
           </ul>
         </div>
       </article>
@@ -263,7 +261,7 @@
         <div><dt>Chất lượng</dt><dd>Unit / Widget / Integration test, review code, mock / stub API</dd></div>
         <div><dt>Dữ liệu &amp; dịch vụ</dt><dd>SQLite, Firebase (Crashlytics, FCM, Remote Config), NoSQL, REST API, SSE / streaming realtime, WebSocket, AWS S3</dd></div>
         <div><dt>Xác thực &amp; nền tảng</dt><dd>Auth0 / OAuth2 PKCE, WebView lai (cookie, header), đa ngôn ngữ (ja/en), màn hình gập &amp; màn hình kép (Android Adaptive Apps, iPhone Duo), xoay màn hình theo cảm biến</dd></div>
-        <div><dt>AI trong phát triển</dt><dd>Claude Code, GitHub Copilot; dùng AI để viết code, debug, phân tích log, review code và sinh test; viết Skill cho Claude Code để tự động hoá việc lặp lại, ví dụ dựng nhanh công cụ đọc chữ từ ảnh (OCR bằng Apple Vision chạy trên máy).</dd></div>
+        <div><dt>AI trong phát triển</dt><dd>Claude Code, GitHub Copilot; tự viết Skill cho Claude Code, ví dụ công cụ đọc chữ từ ảnh chạy trên máy (OCR bằng Apple Vision)</dd></div>
         <div><dt>Giám sát &amp; công cụ</dt><dd>Datadog, Jira, Backlog, Git (GitHub, GitLab)</dd></div>
         <div><dt>Khác</dt><dd>Android (Java, MVC), Golang / Buffalo (cơ bản), OOP, cấu trúc dữ liệu &amp; giải thuật</dd></div>
         <div><dt>Làm việc nhóm</dt><dd>Dẫn dắt nhóm nhỏ, chia việc theo yêu cầu từ BA, phối hợp với UX/UI, backend, DevOps và khách hàng Nhật (qua BrSE)</dd></div>
@@ -278,11 +276,11 @@
       </div>
       <div class="plain">
         <div class="sec__h"><small>06</small><h2>Ngoại ngữ</h2></div>
-        <p><b>Tiếng Anh</b> — đọc hiểu tài liệu kỹ thuật</p>
+        <p><b>Tiếng Anh:</b> đọc hiểu tài liệu kỹ thuật</p>
       </div>
     </section>
 
-    <footer class="page__foot"><span>Huỳnh Đại Phú — Flutter Developer</span><span>2 / 2</span></footer>
+    <footer class="page__foot"><span>Huỳnh Đại Phú · Flutter Developer</span><span>2 / 2</span></footer>
   </section>
 
 </body>

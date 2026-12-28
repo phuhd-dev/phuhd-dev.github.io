@@ -13,7 +13,7 @@
  */
 window.PROFILE = {
   isSample: false,
-  updated: "2026-11",
+  updated: "2026-12",
   // Ngôn ngữ mặc định khi mở trang. Gửi bản tiếng Anh thì thêm ?lang=en vào cuối link.
   defaultLang: "vi",
 
@@ -24,8 +24,8 @@ window.PROFILE = {
   role: "Flutter Developer",
   level: { vi: "Mid-level · 6 năm", en: "Mid-level · 6 years" },
   tagline: {
-    vi: "Tôi làm app mobile đa nền tảng cho fintech, doanh nghiệp và đô thị thông minh. Gần nhất là 2 app giao dịch FX cho thị trường Nhật: **SBI FX** và **OANDA証券**.",
-    en: "I build cross-platform mobile apps for fintech, enterprise and smart-city clients. Most recently: two FX trading apps for the Japanese market, **SBI FX** and **OANDA証券**."
+    vi: "Tôi làm app mobile bằng Flutter. Gần đây nhất là 2 app giao dịch FX cho thị trường Nhật, **SBI FX** và **OANDA証券**.",
+    en: "I build mobile apps with Flutter. My most recent work is two FX trading apps for the Japanese market, **SBI FX** and **OANDA証券**."
   },
   location: { vi: "Nha Trang, Khánh Hòa", en: "Nha Trang, Vietnam" },
   availability: { vi: "Sẵn sàng nhận việc mới", en: "Open to new opportunities" },
@@ -44,8 +44,8 @@ window.PROFILE = {
     website: "",
     cvPage: "cv.html",           // CV khổ A4 (bản tiếng Việt). Để "" thì ẩn nút.
     note: {
-      vi: "Gọi điện, nhắn Zalo / Telegram hay gửi email đều được — tôi sẽ phản hồi sớm nhất có thể.",
-      en: "Call, message me on Zalo / Telegram, or email — I'll get back to you as soon as I can."
+      vi: "Gọi điện, nhắn Zalo / Telegram hay gửi email đều được.",
+      en: "Call, message me on Zalo / Telegram, or email."
     }
   },
 
@@ -57,12 +57,12 @@ window.PROFILE = {
 
   about: {
     vi: [
-      "Flutter Developer (mid-level), có **6 năm phát triển ứng dụng mobile đa nền tảng** (iOS & Android) cho **fintech, doanh nghiệp và đô thị thông minh**. Gần nhất tôi phát triển 2 app giao dịch FX cho thị trường Nhật Bản: **SBI FX** (đã có trên store) và **OANDA証券** (developer chính cùng leader, dựng từ con số 0 đến bản phát hành 1.0.0, 11/2026). Tôi làm chính phần **đặt lệnh, cập nhật giá realtime và đăng nhập**.",
-      "Trước đó tôi là **developer chính của CiAMS**, hệ thống quản lý tài sản cho nhân viên Vinpearl, và đã **giảm 30% thời gian tải app**. Tôi có kinh nghiệm dẫn dắt nhóm nhỏ, review code, xây codebase theo Clean Architecture và viết test, và **dùng AI (Claude Code, GitHub Copilot) hằng ngày** để viết code, debug và kiểm thử."
+      "Tôi là Flutter Developer mid-level, làm app mobile từ tháng 01/2020. Gần bốn năm nay tôi làm remote từ Nha Trang cho GUIDE, trên hai app giao dịch FX của Nhật: **SBI FX** và **OANDA証券**. Phần tôi làm chính là đặt lệnh, cập nhật giá realtime và đăng nhập. Với OANDA証券, tôi là developer chính cùng leader từ ngày đầu dự án đến bản 1.0.0 (11/2026).",
+      "Trước đó tôi là developer chính của **CiAMS**, app quản lý tài sản cho nhân viên Vinpearl, và từng làm team lead nhóm 3 người ở FPT Software. Tôi quen xây codebase theo Clean Architecture, có viết test và review code. Claude Code và GitHub Copilot là công cụ tôi dùng hằng ngày."
     ],
     en: [
-      "Mid-level Flutter developer with **6 years of cross-platform mobile development** (iOS & Android) for **fintech, enterprise and smart-city** clients. Most recently I built two FX trading apps for the Japanese market: **SBI FX** (live on the stores) and **OANDA証券** (main developer alongside the lead, from scratch to the 1.0.0 release in Nov 2026). My main areas were **order entry, real-time prices and login**.",
-      "Before that I was the **main developer of CiAMS**, Vinpearl's asset management app for staff, where I **cut app load time by 30%**. I have led small teams, reviewed code, built Clean Architecture codebases and written tests, and I **use AI (Claude Code, GitHub Copilot) every day** for coding, debugging and testing."
+      "I'm a mid-level Flutter developer and have been building mobile apps since January 2020. For almost four years I've worked remotely from Nha Trang for GUIDE on two Japanese FX trading apps, **SBI FX** and **OANDA証券**. I mainly work on order entry, real-time prices and login. On OANDA証券 I was the main developer alongside the lead, from the first day of the project to version 1.0.0 (Nov 2026).",
+      "Before that I was the main developer of **CiAMS**, an asset management app for Vinpearl staff, and led a team of three at FPT Software. I'm used to Clean Architecture codebases, and I write tests and review code. I use Claude Code and GitHub Copilot every day."
     ]
   },
 
@@ -74,31 +74,31 @@ window.PROFILE = {
       end: null,                                  // vẫn đang làm, dự kiến nghỉ 31/01/2027 → hiện "Hiện tại"
       location: { vi: "Trụ sở: Tân Bình, TP. HCM · Hình thức làm việc: Remote tại Nha Trang", en: "Office: Tan Binh, Ho Chi Minh City · Work mode: Remote from Nha Trang" },
       summary: {
-        vi: "Phát triển 2 app giao dịch FX cho SBI FX và OANDA証券, phục vụ thị trường Nhật Bản. Mỗi dự án có team mobile 3 người (1 leader, 2 developer), làm việc với khách hàng Nhật qua BrSE.",
-        en: "Built two FX trading apps, SBI FX and OANDA証券, for the Japanese market. Each project had a 3-person mobile team (1 lead, 2 developers) working with Japanese clients through a BrSE."
+        vi: "Làm 2 app giao dịch FX cho thị trường Nhật, SBI FX và OANDA証券. Team mobile mỗi dự án có 3 người (1 leader, 2 developer), trao đổi với khách hàng Nhật qua BrSE.",
+        en: "Two FX trading apps for the Japanese market, SBI FX and OANDA証券. Each mobile team has 3 people (1 lead, 2 developers) and talks to the Japanese client through a BrSE."
       },
       highlights: {
         vi: [
-          "Làm chính phần **đặt lệnh của SBIFX**, lõi nghiệp vụ của app: đủ các loại lệnh (thường, IFD, OCO, IFD-OCO, Limit/Stop, Trail, Speed Order), sửa lệnh, đóng vị thế hàng loạt, cùng công thức **lãi/lỗ quy ra Yên và tính theo pips**. Qua kiểm thử tích hợp (ITb) **không phát sinh lỗi nghiêm trọng**.",
-          "Là **developer chính cùng leader**, dựng **app OANDA từ con số 0** (02/2025) đến **bản phát hành 1.0.0** (**11/2026**): home, watchlist, đặt lệnh, position. App đã lên Google Play và TestFlight, beta kín cho **100 người dùng** do OANDA mời, **giao dịch bằng tài khoản thật**.",
-          "Xây phần **cập nhật giá và vị thế realtime**: dữ liệu không bị mất hay sai thứ tự khi mạng chậm, khi đổi tab hoặc khi app chạy nền.",
-          "Đưa app OANDA lên **màn hình gập và màn hình kép** (Pixel Fold, Android Adaptive Apps, **iPhone Duo trên iOS 27 SDK**): bố cục responsive theo kích thước màn hình; giữ đúng trạng thái và **phiên đăng nhập** khi gập, mở hoặc xoay máy; sửa lỗi **app bị treo khi đổi chế độ điều hướng hệ thống** (xử lý cả phía native Android).",
-          "Đề xuất và dựng **mock stream API, mock Remote Config** và cơ chế **chuyển nhanh giữa API thật và stub API**, giúp cả team phát triển và test mà không phải chờ backend. Review code cho các thành viên trong team.",
-          "Đưa **AI (GitHub Copilot, sau đó là Claude Code)** vào công việc hằng ngày: viết code, debug, **dò root cause từ log**, review code và viết test, nhờ vậy **phủ được nhiều case kiểm thử hơn**, kể cả test thao tác trên giao diện app."
+          "Làm chính phần đặt lệnh của **SBI FX**: lệnh thường, IFD, OCO, IFD-OCO, Limit/Stop, Trail, Speed Order, sửa lệnh và đóng vị thế hàng loạt. Tôi cũng viết phần tính lãi/lỗ theo pips và quy ra Yên. Kiểm thử tích hợp (ITb) không phát sinh lỗi nghiêm trọng.",
+          "Là developer chính cùng leader của app **OANDA証券** từ lúc bắt đầu (02/2025) đến bản 1.0.0 (11/2026), làm các màn hình home, watchlist, đặt lệnh và position. App đang beta kín trên Google Play và TestFlight cho 100 người do OANDA mời, giao dịch bằng tài khoản thật.",
+          "Viết phần cập nhật giá và vị thế realtime. Dữ liệu không bị mất hay sai thứ tự khi mạng chậm, khi đổi tab hoặc khi app chạy nền.",
+          "Đưa app OANDA証券 lên màn hình gập và màn hình kép (Pixel Fold, Android Adaptive Apps, iPhone Duo với iOS 27 SDK). Bố cục đổi theo kích thước màn hình; gập, mở hay xoay máy thì app vẫn giữ trạng thái và phiên đăng nhập. Tôi cũng sửa lỗi app bị treo khi đổi chế độ điều hướng hệ thống, phải xử lý cả ở phía native Android.",
+          "Đề xuất và dựng mock stream API, mock Remote Config và cách chuyển nhanh giữa API thật với stub API. Cả team code và test được khi backend chưa xong. Tôi có review code cho các thành viên khác.",
+          "Dùng GitHub Copilot, sau này là Claude Code, hằng ngày để viết code, debug, dò root cause từ log, review và viết test. Nhờ vậy test phủ được nhiều case hơn, kể cả test thao tác trên giao diện app."
         ],
         en: [
-          "Main developer of the **SBIFX order entry**, the core of the app: every order type (market, IFD, OCO, IFD-OCO, Limit/Stop, Trail, Speed Order), order amendment, bulk position closing, plus **P/L in yen and in pips**. **No critical defects** in integration testing (ITb).",
-          "As **main developer alongside the lead**, built the **OANDA app from scratch** (Feb 2025) to its **1.0.0 release** (**Nov 2026**): home, watchlist, order entry, positions. It is now on Google Play and TestFlight as an invite-only beta for **100 users** trading on **live accounts**.",
-          "Built **real-time price and position updates** that never drop or reorder data on slow networks, tab switches or while the app is in the background.",
-          "Brought the OANDA app to **foldable and dual-screen devices** (Pixel Fold, Android Adaptive Apps, **iPhone Duo on the iOS 27 SDK**): size-responsive layouts; state and **login session** kept when folding, unfolding or rotating; fixed an **app freeze when switching the system navigation mode** (including on the native Android side).",
-          "Proposed and built **mock streaming APIs, a mock Remote Config** and a **quick switch between real and stub APIs**, so the whole team could develop and test without waiting on the backend. Reviewed code for teammates.",
-          "Brought **AI (GitHub Copilot, then Claude Code)** into daily work: writing code, debugging, **tracing root causes from logs**, reviewing code and writing tests, which **widened test coverage**, including UI interaction tests."
+          "Main developer of **SBI FX** order entry: market, IFD, OCO, IFD-OCO, Limit/Stop, Trail and Speed Order, plus order amendment and bulk position closing. I also wrote the P/L calculation in pips and in yen. Integration testing (ITb) found no critical defects.",
+          "Main developer alongside the lead on **OANDA証券**, from the start (Feb 2025) to version 1.0.0 (Nov 2026). I worked on the home, watchlist, order entry and position screens. The app is in closed beta on Google Play and TestFlight for 100 users invited by OANDA, who trade on live accounts.",
+          "Wrote the real-time price and position updates. No data is lost or out of order when the network is slow, when the user switches tabs or when the app is in the background.",
+          "Got the OANDA証券 app working on foldable and dual-screen devices (Pixel Fold, Android Adaptive Apps, iPhone Duo with the iOS 27 SDK). The layout follows the screen size, and the app keeps its state and login session when the device is folded, unfolded or rotated. I also fixed a freeze when switching the system navigation mode, which needed changes on the native Android side.",
+          "Proposed and built a mock streaming API, a mock Remote Config and a quick way to switch between the real and stub APIs. The whole team could code and test before the backend was ready. I also review teammates' code.",
+          "I use GitHub Copilot, and later Claude Code, every day to write code, debug, trace root causes from logs, review and write tests. Our tests now cover more cases, including UI interaction tests."
         ]
       },
       // Tiêu đề ngắn cho từng gạch đầu dòng ở trên (cùng thứ tự). Có tiêu đề thì công ty này được trình bày dạng lưới nổi bật.
       titles: {
-        vi: ["Đặt lệnh SBIFX", "OANDA từ con số 0 đến 1.0.0", "Giá & vị thế realtime", "Màn hình gập & màn hình kép", "Mock API cho cả team", "AI trong công việc hằng ngày"],
-        en: ["SBIFX order entry", "OANDA from scratch to 1.0.0", "Real-time prices & positions", "Foldable & dual-screen", "Mock APIs for the team", "AI in daily work"]
+        vi: ["Đặt lệnh SBI FX", "OANDA từ con số 0 đến 1.0.0", "Giá & vị thế realtime", "Màn hình gập & màn hình kép", "Mock API cho cả team", "AI trong công việc hằng ngày"],
+        en: ["SBI FX order entry", "OANDA from scratch to 1.0.0", "Real-time prices & positions", "Foldable & dual-screen", "Mock APIs for the team", "AI in daily work"]
       },
       tech: ["Flutter", "Riverpod", "AutoRoute", "SSE", "Auth0", "Platform channel"]
     },
@@ -114,16 +114,16 @@ window.PROFILE = {
       },
       highlights: {
         vi: [
-          "Là **developer chính**, đưa CiAMS về đích **đúng hạn** dù yêu cầu nghiệp vụ thay đổi liên tục.",
-          "Xây chế độ **offline**: app vẫn dùng được khi mất mạng và **tự đồng bộ dữ liệu khi có mạng lại**. Cache dữ liệu cục bộ (SQLite) kết hợp lazy loading giúp **giảm 30% thời gian tải app**.",
-          "Xây các nghiệp vụ trên app: **kiểm kê tài sản bằng quét mã**, giao việc và bảo trì, tra cứu thông tin và lịch sử vòng đời tài sản, quản lý kho vật tư – phụ tùng, **báo lỗi kèm chụp ảnh** và ghi chỉ số điện nước.",
-          "Phối hợp với DevOps và backend để **tích hợp Datadog** vào app, giúp theo dõi lỗi và hiệu năng ngay trên môi trường thật."
+          "Giao app đúng hạn dù yêu cầu nghiệp vụ thay đổi liên tục.",
+          "Làm chế độ offline: mất mạng app vẫn dùng được, có mạng lại thì tự đồng bộ. Cache bằng SQLite cùng lazy loading **giảm 30%** thời gian tải app.",
+          "Làm các nghiệp vụ kiểm kê tài sản bằng quét mã, giao việc và bảo trì, tra cứu thông tin và lịch sử vòng đời tài sản, kho vật tư phụ tùng, báo lỗi kèm ảnh, ghi chỉ số điện nước.",
+          "Cùng DevOps và backend đưa Datadog vào app để theo dõi lỗi và hiệu năng trên production."
         ],
         en: [
-          "As **main developer**, shipped CiAMS **on schedule** despite constantly changing business requirements.",
-          "Built an **offline mode**: the app keeps working without a connection and **syncs automatically once back online**. Local caching (SQLite) plus lazy loading **cut app load time by 30%**.",
-          "Built the app's business flows: **asset inventory by code scanning**, work orders and maintenance, asset details and lifecycle history, spare-parts stock, **fault reports with photos** and utility meter readings.",
-          "Worked with DevOps and backend to **integrate Datadog**, tracking errors and performance in production."
+          "Delivered the app on schedule while the business requirements kept changing.",
+          "Built the offline mode: the app works without a connection and syncs by itself once it is back online. SQLite caching and lazy loading cut app load time **by 30%**.",
+          "Built asset inventory by code scanning, work orders and maintenance, asset details and lifecycle history, spare-parts stock, fault reports with photos, and utility meter readings.",
+          "Worked with DevOps and backend to add Datadog to the app for tracking errors and performance in production."
         ]
       },
       tech: ["Flutter", "GetX", "SQLite", "Firebase", "Datadog"]
@@ -135,19 +135,19 @@ window.PROFILE = {
       end: "2021-10",
       location: { vi: "TP. Thủ Đức, TP. HCM", en: "Thu Duc City, Ho Chi Minh City" },
       summary: {
-        vi: "Phát triển DxKit, app tiện ích dành cho cư dân khu đô thị.",
-        en: "Built DxKit, a services app for residents of urban developments."
+        vi: "Làm **DxKit**, app tiện ích cho cư dân khu đô thị.",
+        en: "Worked on **DxKit**, a services app for residents of urban developments."
       },
       highlights: {
         vi: [
-          "**Team Lead dự án DxKit** (03–06/2021), dẫn dắt nhóm **3 người** ở giai đoạn kick-off. Tôi nhận yêu cầu từ BA, chia task, giao cho đúng người và giữ dự án đúng tiến độ.",
-          "Điều phối việc phát hành phiên bản mới, cập nhật tính năng và bản sửa lỗi.",
-          "Phân tích báo cáo lỗi để tìm ra xu hướng và xử lý dứt điểm các lỗi tái diễn."
+          "Team Lead nhóm 3 người ở giai đoạn kick-off (03–06/2021). Tôi nhận yêu cầu từ BA, chia task cho từng người và giữ dự án đúng tiến độ.",
+          "Điều phối các đợt phát hành tính năng mới và bản sửa lỗi.",
+          "Đọc báo cáo lỗi để tìm những lỗi hay lặp lại và sửa dứt điểm."
         ],
         en: [
-          "**Team Lead for DxKit** (Mar–Jun 2021), leading a **3-person team** through kick-off: took requirements from the BA, split the work, assigned it to the right people and kept the project on schedule.",
-          "Coordinated new releases, feature updates and bug-fix releases.",
-          "Analysed bug reports to spot trends and permanently fix recurring defects."
+          "Team lead for a group of 3 during kick-off (Mar–Jun 2021). I took requirements from the BA, split the work between us and kept the project on schedule.",
+          "Coordinated feature and bug-fix releases.",
+          "Went through bug reports to find recurring defects and fix them for good."
         ]
       },
       tech: ["Flutter", "BLoC", "RxDart", "Provider", "Firebase"]
@@ -159,17 +159,17 @@ window.PROFILE = {
       end: "2020-10",
       location: { vi: "Quận 1, TP. HCM", en: "District 1, Ho Chi Minh City" },
       summary: {
-        vi: "Phát triển Mano, nền tảng kiểm duyệt và xem video.",
-        en: "Built Mano, a video moderation and viewing platform."
+        vi: "Làm **Mano**, nền tảng kiểm duyệt và xem video.",
+        en: "Worked on **Mano**, a video moderation and viewing platform."
       },
       highlights: {
         vi: [
-          "Cùng nhóm hoàn thiện app Mano trên Flutter: quản lý tài khoản và xem video đã kiểm duyệt.",
-          "Hỗ trợ đội backend (Golang / Buffalo) xây **API tải video lên AWS S3**, cùng **WebSocket server và client**."
+          "Cùng nhóm hoàn thiện app Flutter, gồm quản lý tài khoản và xem video đã kiểm duyệt.",
+          "Hỗ trợ đội backend (Golang / Buffalo) làm API tải video lên AWS S3, WebSocket server và client."
         ],
         en: [
-          "Helped the team complete the Mano Flutter app: account management and viewing moderated videos.",
-          "Supported the backend team (Golang / Buffalo) in building a **video upload API to AWS S3** and a **WebSocket server and client**."
+          "Finished the Flutter app with the team, covering account management and viewing moderated videos.",
+          "Helped the backend team (Golang / Buffalo) build a video upload API to AWS S3 and a WebSocket server and client."
         ]
       },
       tech: ["Flutter", "BLoC", "Firebase", "Golang", "AWS S3"]
